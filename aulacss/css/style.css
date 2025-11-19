@@ -1,0 +1,27 @@
+/* Asterisco é uma config para
+toda a página 
+*{
+
+}
+*/
+body{
+    background-color: #8a87e0;
+}
+p{
+    background-color: #aabbcc;
+    text-align: center;
+}
+.paragrafo_titulo{
+    color:#c1db8d;
+    width: 180px;
+    margin:auto;
+    border-radius: 5px 10px 20px 20px;
+}
+.paragrafo_titulo:hover{
+    background-color:#d7ddcb;
+    color:#000000;
+    width: 220px;
+}
+#gosto_deste{
+    background-color:#9ee215;
+}

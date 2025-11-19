@@ -1,0 +1,97 @@
+body, footer{
+
+font-family: "Poppins", sans-serif;
+font-size: 16px;
+background-color: #1c1f24;
+color: #e8eaed;
+line-height: 1.6;
+overflow-x: hidden;
+
+}
+
+table{
+
+width: 100%;
+border-collapse: collapse;
+background-color: #1c1f24;
+color: #E8EAED;
+border: 2px solid #FFAA00;
+
+}
+
+th, td{
+
+padding: 10px 12px;
+border: 1px solid #FFAA00;
+transition: all 0.2s ease-in-out;
+
+}
+
+th{
+
+background-color: #FFAA00;
+color: #1c1f24;
+text-align: left;
+
+}
+
+tr:nth-child(even){
+
+background-color: #2a2e35;
+
+}
+
+tr:hover{
+
+background-color: #FFCC33;
+color: #1c1f24;
+box-shadow: 0 0 10px #FFCC33;
+transform: scale(1);
+z-index: 3;
+
+}
+
+input,select{
+    
+padding: 10px 15px;
+font-size: 16px;
+border: 2px solid #FFAA00;
+border-radius: 6px;
+outline: none;
+background-color: #1c1f24;
+color: #E8EAED;
+transition: all 0.2s ease-in-out;
+
+}
+
+input, select:focus{
+
+border-color: #FFCC33;
+box-shadow: 0 0 8px #FFCC33;
+background-color: #111111;
+color: #1c1f24;
+
+}
+
+button{
+
+background-color: #FFAA00;
+color: #1c1f24;
+border: 2px solid #FFAA00;
+padding: 12px 24px;
+font-weight: 600;
+font-size: 16px;
+cursor: pointer;
+border-radius: 8px;
+transition: all 0.2s ease-in-out;
+box-shadow: 0 0 10px #FFAA00;
+    
+}
+    
+button:hover{
+    
+background-color: #FFCC33;
+border-color: #FFCC33;
+box-shadow: 0 0 15px #FFCC33;
+    
+}

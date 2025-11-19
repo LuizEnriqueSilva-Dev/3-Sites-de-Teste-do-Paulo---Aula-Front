@@ -1,0 +1,114 @@
+html, body, footer{
+
+font-family: "Poppins", sans-serif;
+font-size: 16px;
+background-color: #1c1f24;
+color: #e8eaed;
+line-height: 1.6;
+overflow-x: hidden;
+
+}
+
+li a{
+
+color: #4DD0E1; 
+text-decoration: none;
+font-weight: 500;
+margin-right: 150px;
+cursor: pointer;
+
+}
+
+li a:hover{
+
+color: #26C6DA; 
+text-decoration: underline;
+font-size: 20px;
+
+}
+
+nav li{
+
+list-style-type: none;
+
+}
+
+.features li:first-child{
+
+color: #0066ff;
+list-style-type: none;
+
+}
+
+.features li:last-child{
+
+color: #15ff00;
+list-style-type: square;
+
+}
+
+button{
+
+background-color: #000000;
+color: #00FFAB;
+border: 2px solid #00FFAB;
+padding: 10px 20px;
+cursor: pointer;
+border-radius: 8px;
+transition: 0.2s ease-in-out;
+box-shadow: 0 0 10px #00FFAB;
+
+}
+
+button:hover{
+
+background-color: #111111;
+color: #00C377;
+box-shadow: 0 0 15px #00FFAB;
+
+}
+
+button:active{
+
+background-color: #222222;
+color: #009A5A;
+transform: scale(0.97);
+
+}
+
+input{
+
+padding: 10px 15px;
+font-size: 16px;
+border: 2px solid #CCCCCC;
+border-radius: 6px;
+outline: none; 
+transition: all 0.2s ease-in-out;
+
+}
+
+input:focus{
+
+border-color: #00FFAB;
+box-shadow: 0 0 8px #00FFAB;
+background-color: #111111;
+color: #FFFFFF;
+
+}
+
+a[target="_blank"]{
+
+color: #00FFAB;
+text-decoration: none;
+font-weight: 500;
+border-bottom: 2px dashed #00FFAB;
+transition: all 0.2s ease-in-out;
+
+}
+
+a[target="_blank"]:hover{
+
+color: #009A5A;
+border-bottom: 2px solid #00FFAB;
+
+}
